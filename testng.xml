@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Master Suite">
+    <test thread-count="5" name="Test">
+        <parameter name="os" value="windows"/>
+        <parameter name="browser" value="chrome"/>
+        <classes>
+<!--            <class name="testCases.AccountRegistrationTest"/>-->
+            <class name="testCases.LoginTest"/>
+        </classes>
+    </test>
+</suite>
